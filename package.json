@@ -1,0 +1,9 @@
+{
+  "name": "noob-to-exile",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {"build": "node build.mjs", "test": "node --test tests/*.test.js"},
+  "dependencies": {"@vercel/blob": "3.0.1"}
+}

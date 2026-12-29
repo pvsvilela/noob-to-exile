@@ -1,0 +1,44 @@
+# NTE
+
+Guia de Path of Exile 2 para iniciantes. Na primeira visita, o jogador escolhe o caminho e a classe. As dicas, o glossário, o comparador e as marcações de progresso funcionam sem cadastro.
+
+## Do GitHub para a Vercel
+
+1. Extraia o ZIP no computador. Abra a pasta onde estão `index.html`, `package.json` e `vercel.json`.
+2. Crie um [repositório no GitHub](https://github.com/new). Pode usar o nome `nte`. Deixe o repositório vazio, sem criar um README automático.
+3. Clique em **uploading an existing file**. Se o repositório já tiver arquivos, use **Add file → Upload files**. Arraste o conteúdo extraído, incluindo as pastas `api` e `tests`. Confira que `api/sugestoes.js` aparece dentro de `api` e que `index.html` está na raiz. Envie os arquivos descompactados e clique em **Commit changes**.
+4. Abra [New Project na Vercel](https://vercel.com/new), conecte sua conta do GitHub e clique em **Import** ao lado do repositório.
+5. Deixe **Root Directory** na raiz (`./`). Se o painel pedir **Framework Preset**, selecione **Other**. Clique em **Deploy** e abra o endereço gerado.
+
+O arquivo `vercel.json` já define a instalação, a compilação e a pasta de saída. A Vercel usa Node.js 24 e publica a função `/api/sugestoes` junto com o site. O guia pode ser publicado sem configurar credenciais.
+
+Depois da conexão, cada envio para a branch de produção, normalmente `main`, inicia uma nova publicação. Para atualizar, salve os arquivos alterados nos mesmos caminhos e confirme as mudanças no GitHub.
+
+## Guia de ascendências
+
+Abra **Ajuda → Ascendências** ou use o atalho na tela inicial depois de escolher a classe. Em **Qual escolher?**, compare os estilos de jogo, confira as passivas na Wiki e veja as builds que já estão no catálogo. Consultar outra classe preserva o personagem ativo.
+
+Em **Pontos e provas**, informe o total recebido no jogo, incluindo os pontos já gastos. Com 2 pontos, indique a primeira prova concluída. O guia mostra onde obter a próxima chave e como chegar ao altar. No fim da página, abra **Quais são os requisitos de cada etapa?** para consultar todas as dificuldades.
+
+O registro é manual, separado por perfil e classe. Ele acompanha a exportação do progresso. O guia segue as regras da versão 1.0 e usa a [Wiki de PoE 2](https://www.poe2wiki.net/wiki/Ascension_Trials) e o [PoE2DB](https://poe2db.tw/us/Ascendancy_class) como referências. Confira o aviso da chave no jogo antes de usá-la.
+
+## Ativar as sugestões da comunidade
+
+Sem armazenamento, o visitante pode escrever, copiar ou baixar a sugestão. O guia não confirma entregas nesse modo.
+
+1. No painel da Vercel, abra **Storage** e crie um **Blob** com acesso **Private**. Conecte-o ao projeto e ative a conexão para **Production**. Mantenha os nomes padrão das variáveis.
+2. Confira se a conexão forneceu `BLOB_READ_WRITE_TOKEN` ou o identificador `BLOB_STORE_ID` com acesso via OIDC. Mantenha as credenciais apenas no ambiente da Vercel.
+3. Faça **Redeploy** e abra **Comunidade → Enviar sugestão**. Envie uma mensagem de teste e anote o protocolo.
+4. Abra o armazenamento privado na Vercel. Em `sugestoes/`, procure o arquivo JSON que começa com o protocolo. Cada sugestão traz o texto, a categoria, a área, a data em UTC e os identificadores. Os dados do personagem permanecem no navegador.
+
+O endereço `/api/sugestoes` informa a disponibilidade e recebe mensagens. A leitura das sugestões fica restrita ao armazenamento privado. O limite básico de 60 tentativas de gravação por minuto vale por instância. Para limitar tráfego de todo o projeto, configure regras no Firewall da Vercel. Confira as cotas e os custos do seu plano de armazenamento antes de divulgar o site.
+
+## Conferir a primeira visita
+
+Abra o endereço principal em uma janela anônima. Escolha **Campanha**, **Atlas** ou **Primeiros passos**. Selecione uma classe e continue. Criar um personagem é opcional. As próximas visitas no mesmo navegador passam direto ao guia.
+
+O progresso é local a cada endereço. Para levar um personagem da prévia para a URL definitiva, use **Meu personagem → Exportar progresso** na origem. Na primeira tela do novo endereço, escolha **Importar progresso** e abra o arquivo JSON. A importação cria uma cópia.
+
+## Testes locais
+
+Com Node.js 24, execute `npm ci`, `npm test` e `npm run build`. Os testes da API usam armazenamento simulado. Para testar apenas a interface, abra `index.html` no navegador. O guia funciona offline, exceto pelas referências externas e pelo envio de sugestões.
