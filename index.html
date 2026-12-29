@@ -1791,6 +1791,187 @@ body.entering .head{max-width:1180px;width:91%;padding:0;flex-wrap:nowrap}
 .acTable small{display:block;color:var(--sub);margin-top:4px}
 @media(max-width:760px){.progressLinks{display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.acTable th,.acTable td{padding:8px 5px;font-size:13px}.acTable th:first-child{width:22%}.acTable small{font-size:12px}}
+/* Guia do baú e consulta das quatro provas */
+.stHero{background:linear-gradient(108deg,#192e32,#16282b 60%,#15272a)}
+.stHero .stArt{height:100%;width:48%;position:absolute;right:0;top:0;z-index:-2;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
+.stBody{margin:26px 0 32px;overflow-wrap:anywhere}
+.stPlan{display:grid;grid-template-columns:minmax(270px,31%) minmax(0,1fr);align-items:start;gap:24px}
+.stSide,.stOrder li,.stCard,.stShelf>div,.acDecision{background:linear-gradient(110deg,#1a282b,#141f23 90%);border:1px solid #3b494b;border-radius:5px;padding:22px}
+.stSide{background:#132024;padding:22px 23px}
+.stBody h2,.acVerdict h3{font-size:27px;line-height:1.2}
+.stBody h3{font-size:20px;line-height:1.25}
+.stBody p,.stEnd small,.stBottom small{color:#c1ccc9;font-size:15px;line-height:1.52;margin-top:9px}
+.stSide label{display:block;font-size:16px;font-weight:600}
+.stSide p+label{margin-top:16px}
+.stBody .small{font-size:10px;letter-spacing:1.5px;line-height:1.35;margin-bottom:6px}
+.stBody select,.stFilters label,.stPrices{background:#0f191d;border:1px solid #44575a;border-radius:4px;min-height:44px;font-size:16px}
+.stBody select{width:100%;padding:7px 10px;color:#f4eada;font-weight:560}
+.stSide select{margin:10px 0 2px}
+.stLine{height:1px;background:#3a494a;margin:21px 0}
+.stSide .nxLink,.stCard .nxLink{margin-top:8px}
+.stPrices,.stEnd,.stRow,.stBottom,.stTop,.stFilters,.stFilters label,.stHave,.stDemo,.acJump,.acVerdict,.acWays{display:flex;align-items:center;gap:12px}
+.stTop,.stEnd,.stBottom{justify-content:space-between;flex-wrap:wrap}
+.stPrices{min-height:42px;gap:3px;padding:3px;max-width:100%}
+.stPrices button{flex:1;font-size:14px;font-weight:570;min-height:35px;padding:5px 9px;border-radius:3px;white-space:nowrap;color:#b5c8c8}
+.stPrices button[aria-pressed=true]{background:#304244;color:#ffdb9f;box-shadow:0 1px 4px #08121552}
+.stBody .stFine,.stEnd small,.stBottom small,.stBottom>span{font-size:13px;color:#acbcb9}
+.stOrder ol{list-style:none;padding:0;margin:17px 0 12px;display:grid;gap:12px;counter-reset:steps}
+.stOrder li{padding:16px 20px 12px;position:relative}
+.stOrder li.stRecommended{border-color:#bc9863;background:linear-gradient(105deg,#322c21,#1f2220);box-shadow:inset 3px 0 #dab271}
+.stGot{border-color:#395e58}.stNext{padding-top:3px}.stNext h2{font-size:30px}
+.stNext p{margin-top:6px}.stRow h3{font-size:21px}
+.stOrder li>p,.stOrder li>.stBottom{margin-left:86px}
+.stOrder li>.stBottom{margin-top:9px}
+.stHave{gap:7px;text-align:left;font-weight:550;font-size:14px;min-height:36px;color:#d1ddd9}
+.stHave>span{border:1px solid #667b7b;border-radius:3px;display:grid;place-items:center;width:18px;height:18px}
+.stHave .i{width:15px;height:15px;visibility:hidden}
+.stHave[aria-checked=true]{color:var(--aqua)}
+.stHave[aria-checked=true]>span{background:#84cfc0;color:#122327;border-color:var(--aqua)}
+.stHave[aria-checked=true] .i{visibility:visible;stroke-width:2.8}
+.stHave:hover span{border-color:var(--accent)}
+.stNum{width:22px;flex:none;font:600 21px var(--serif);color:#92a3a5;text-align:center}
+.stRecommended .stNum{color:#efc98e}
+.stIcon{display:grid;place-items:center;width:40px;height:40px;flex:none;border:1px solid #63817f;border-radius:6px;background:radial-gradient(#25443f,#1b2f30);color:#a1e2d0}
+.stIcon .i{width:24px;height:24px}
+.stIcon.st1{color:#f2c681;border-color:#866a42;background:radial-gradient(#513c22,#2b281f)}
+.stIcon.st2{color:#aed9ff;border-color:#4a6981;background:radial-gradient(#2c4862,#1f2a35)}
+.stIcon.st3{color:#d4b2f4;border-color:#755e8a;background:radial-gradient(#49395b,#241f30)}
+.stRow>b{font-weight:600;font-size:15px;white-space:nowrap;color:#f0c889;margin-left:auto}
+.stBottom small,.stEnd small{margin:0}.stEnd{gap:5px 20px}
+.stTop{margin-bottom:16px}
+.stFilters{margin:10px 0 19px}
+.stFilters label{flex:1;padding:0 13px;min-width:0;color:var(--aqua)}
+.stFilters label:focus-within{outline:2px solid var(--aqua)}
+.stFilters input{outline:0;border:0;background:transparent;flex:1;padding:8px 0;width:100%;min-width:0;color:var(--ink);font:inherit}
+.stFilters input::placeholder{color:#a6b4b4}
+.stFilters select{width:auto;font-size:15px}.stFilters #stCount{color:var(--sub);font-size:14px;min-width:68px;text-align:right}
+#stItems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stCard{display:flex;flex-direction:column;padding:21px 22px 12px}.stCatalogue>.stFine{margin:-6px 0 15px}
+.stCard .small{margin-bottom:3px}
+.stCard p{margin-top:14px}.stCard p b,.stFree p b{color:var(--ink)}
+.stCard details{margin:8px 0 10px}
+.stCard summary{cursor:pointer;color:var(--aqua);font-size:14px;font-weight:580;padding:9px 0}
+.stCard details p{margin:5px 0 12px}
+.stCard .stTip{border-left:2px solid #937442;padding:3px 12px;color:#e7d7bf}
+.stCard .stBottom{border-top:1px solid #394749;margin-top:auto;padding-top:8px;min-height:45px}
+.stSpot{max-width:790px;margin:auto}.stSpot>.nxLink{margin-top:13px}
+.stEmpty{grid-column:1/-1}
+.stFree>h3{margin-top:25px;color:var(--accent);font-size:22px}
+.stFree>p{max-width:865px;font-size:16px}
+.stShelf{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 30px}
+.stShelf>div{border-top:3px solid #c89e61;padding:18px 18px 21px}
+.stShelf>div:nth-child(2){border-top-color:#84c6c0}.stShelf>div:nth-child(3){border-top-color:#89aed2}.stShelf>div:nth-child(4){border-top-color:#ab95c6}
+.stShelf b{display:inline-grid;place-items:center;border-radius:50%;width:27px;height:27px;background:#101b1f;color:#edc68a;border:1px solid #816545;margin-bottom:10px}
+.stShelf small{display:block;margin-top:13px;color:var(--aqua);font-size:13px}
+.stShelf small+p{font-size:14px;margin-top:3px}
+.stDemo{color:#eed2a3;background:linear-gradient(90deg,#243635,#142123);border:1px solid #3a504e;padding:15px 20px;border-radius:5px;margin:17px 0;justify-content:center;flex-wrap:wrap}
+.stDemo kbd{font:550 14px var(--ui);padding:5px 9px;background:#111b1e;border:1px solid #506564;border-bottom-width:3px;border-radius:4px;color:var(--ink)}
+.stDemo .i{color:var(--aqua)}.stFree .stEnd{margin-top:20px;justify-content:start}
+.acStages{margin:25px 0 28px}
+.acStepsNav,.acReasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 7px}
+.acStepsNav button{padding:14px 17px;border-radius:4px;border:1px solid #415052;background:#152125;text-align:left}
+.acStepsNav span{display:flex;align-items:center;gap:5px;font-size:17px;font-weight:600}.acStepsNav .i{width:17px;margin-left:auto;color:var(--aqua)}
+.acStepsNav small{display:block;font-size:14px;margin-top:5px;color:#b8c8c6}
+.acStepsNav button[aria-pressed=true]{border-color:#c39b5c;box-shadow:inset 0 -2px #d7aa68;color:#f6d397;background:linear-gradient(105deg,#43331f,#252625)}
+.acStepsNav button:hover,.acWays button:hover{border-color:var(--accent)}
+.acPlanner .acLocation{margin-top:9px;color:#d4dedb}
+.acDecision{margin:20px 0;padding:20px 24px}
+.acWays{gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.acWays button{border-radius:4px;background:#131e21;border:1px solid #445356;padding:9px 13px;font-size:14px;font-weight:550}
+.acWays button[aria-pressed=true]{background:#203b39;color:#a9e9db;border-color:#70afa5}
+.acVerdict{align-items:start;gap:14px;padding:14px 17px;background:#111d21;border-left:3px solid var(--accent)}
+.acVerdict h3{font-size:21px;color:#f1cf93}.acVerdict .i{color:#efc881;margin-top:4px}.acVerdict p{font-size:15px;margin-top:5px}
+.acReasons{grid-template-columns:1fr 1fr;gap:30px;margin:17px 0 0}
+.acReasons p{font-size:15px}.acReasons b{display:block;color:var(--ink);font-weight:600;font-size:16px;margin-bottom:5px}
+.acJump{flex-wrap:wrap;gap:5px 21px;margin:13px 0}
+#nxQuick a+a{padding-inline:15px}
+@media(max-width:1120px){
+ #nxQuick a+a{font-size:14px;padding-inline:10px;gap:5px}
+ .stShelf{grid-template-columns:1fr 1fr}
+ .stPlan{gap:18px}.stOrder li{padding-inline:16px}
+}
+@media(max-width:990px){
+ #nxQuick{display:grid;grid-template-columns:repeat(4,1fr);padding:0 10px 4px}
+ #nxQuick .nxStart{grid-column:1/-1;justify-content:center;border-bottom:1px solid #385055;padding:6px 0}
+ #nxQuick a+a{border-left:0;justify-content:center;padding-inline:5px}
+ .nxTabs{gap:7px;justify-content:space-between}.nxTabs a{font-size:13px;gap:5px}
+ .stSide,.stCard{padding:16px}
+ .stSide .stPrices button{padding-inline:6px}
+ .stRow h3{font-size:19px}.stRow{gap:9px}
+ .stOrder li>p,.stOrder li>.stBottom{margin-left:0}
+ .acStepsNav button{padding:12px}.acStepsNav{gap:8px}
+}
+@media(max-width:825px){
+ .nxTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0 6px}
+ .nxTabs a{min-height:40px;justify-content:center}
+ #stItems{grid-template-columns:1fr}
+ .stPlan{grid-template-columns:1fr}
+ .stSide{display:grid;grid-template-columns:1fr 1fr;gap:5px 20px;align-items:center}
+ .stSide p,.stSide h3,.stSide .stLine,.stSide a{grid-column:1/-1}
+ .stSide .stLine{margin:7px 0}.stSide label,.stSide p+label,.stSide .small{margin:0}
+ .stSide select,.stSide p{margin:2px 0}
+ .stSide .stStartFree{display:none}
+ .stSide .stLine:nth-last-child(3){margin-bottom:1px}
+ .stSide .nxLink{margin:0}
+ .stHero .stArt{width:51%;right:-6%}
+ .acStepsNav{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ #nxQuick{grid-template-columns:repeat(2,1fr)}
+ #nxQuick a:nth-child(2){grid-column:auto;border-bottom:0}
+ #nxQuick a+a{font-size:14px;padding:10px 0}#nxQuick a+a .i{display:block}
+ .stNav a,.stNav a+a{font-size:14px;flex:1;text-align:center}
+ .stNav .i{display:none}
+ .stBody{margin-top:17px}.stBody h2{font-size:24px}
+ .stFilters{flex-wrap:wrap;gap:9px}.stFilters label{flex-basis:100%}
+ .stFilters select{flex:1;min-width:0}
+ .stEnd small{max-width:100%}.stSide .stFine{font-size:12px}
+ .stRow h3{font-size:18px}
+ .acDecision{padding:16px}.acReasons{grid-template-columns:1fr;gap:12px}
+ .acWays button{font-size:13px;padding:9px}
+}
+@media(max-width:600px){
+ .stHero .stArt{width:55%;height:auto;right:-6%;top:0;max-height:88px}
+ .stShelf{grid-template-columns:1fr 1fr;gap:8px}
+ .stShelf>div{padding:13px}.stShelf p{font-size:14px}
+ .stShelf h3{font-size:17px}
+ .stSide{display:block}.stSide select{margin:7px 0}.stSide p+label{display:block;margin-top:10px}
+ .stSide .stLine{margin:12px 0}.stSide .stLine:nth-last-child(3){margin:6px 0 0;border:0;opacity:0}
+ .stSide .small{display:none}.stSide .stPrices{margin-bottom:6px}
+ .stPrices button{font-size:13px}
+ .stCard .stRow,.stOrder .stRow{gap:8px}.stCard .small{letter-spacing:.7px}
+ .stCard,.stOrder li{padding:15px 13px 11px}
+ .stIcon{width:33px;height:33px}.stIcon .i{width:21px;height:21px}
+ .stRow b,.stHave,.stBottom .nxLink{font-size:13px}
+ .stOrder .stNum{font-size:17px;width:15px}.stOrder li p,.stCard p{font-size:14px}
+ .stDemo{gap:6px;font-size:14px;padding:12px 8px}
+ .stDemo .i{width:16px}
+ .nxTabs a{font-size:12px;gap:4px}
+ .acStages{margin:20px 0}
+ .acStepsNav button{padding:10px}
+ .acStepsNav span{font-size:15px}.acStepsNav small{font-size:12px}
+ .acVerdict{padding:13px;gap:8px}.acVerdict h3{font-size:19px}
+}
+@media(max-width:450px){
+ .nxTabs a{font-size:12px;letter-spacing:-.1px}.nxTabs .i{display:none}
+ .stNav a,.stNav a+a{font-size:12px;padding:12px 6px}
+ .stCard .stRow h3,.stOrder h3{font-size:17px}
+ .stShelf{grid-template-columns:1fr}
+ .stShelf b{float:left;margin-right:10px}
+ .stShelf h3{padding-top:2px}
+ .stDemo .i:first-child,.stDemo .i:nth-last-child(2){display:none}
+ .stDemo{display:grid;grid-template-columns:1fr;justify-items:center}
+ .stDemo .i{transform:rotate(90deg)}
+ .stDemo .i:nth-last-child(2){display:none}
+}
+@media(max-width:365px){
+ .nxTabs a{font-size:11px}
+ .acStepsNav span{font-size:13px}
+ .acStepsNav small{font-size:11px}
+ .stNav a,.stNav a+a{font-size:11px}
+ .stOrder .stIcon{display:none}
+}
+.acShortcuts{border-top:1px solid var(--line);padding-top:12px;margin-top:-12px}
 </style>
 </head>
 <body class="entering">
@@ -2821,7 +3002,7 @@ const atlas=[
  ['Escolha uma mecânica para repetir','Compare tempo, mortes e recompensas em mapas parecidos. Quando decidir, use a @tablet correspondente em mapas compatíveis.','Dica']
  ]]
 ];
-const navPages={ascendencias:'Ascendências','primeiros-passos':'Primeiros passos',glossario:'Glossário',comparar:'Comparar itens',sobre:'Comunidade',inicio:'Início',campanha:'Campanha',atlas:'Atlas',builds:'Builds',craft:'Craft',personagem:'Meu personagem',ajuda:'Estou com dificuldade'};
+const navPages={stash:'Abas do baú',ascendencias:'Ascendências','primeiros-passos':'Primeiros passos',glossario:'Glossário',comparar:'Comparar itens',sobre:'Comunidade',inicio:'Início',campanha:'Campanha',atlas:'Atlas',builds:'Builds',craft:'Craft',personagem:'Meu personagem',ajuda:'Estou com dificuldade'};
 const modes=['Essencial','Iniciante','Completista'];
 const modeInfo=['História, bônus permanentes e seus pré-requisitos.','Rota com bônus, gemas, desbloqueios e dicas de classe.','Todos os objetivos catalogados, inclusive os tesouros opcionais.'];
 const defaults={cls:'W',mode:1,selected:{},atlasStep:0,atlasDone:{},atlasTab:0,visited:false};
@@ -2962,13 +3143,14 @@ function renderPage(){
  $('asPath').setAttribute('aria-current',reading?'false':'page');
  $('asBook').setAttribute('aria-current',reading?'page':'false');
  $('home').hidden=view!=='inicio';$('campaign').hidden=view!=='campanha';$('atlas').hidden=view!=='atlas'||reading;$('library').hidden=view!=='builds';$('support').hidden=view!=='ajuda';$('profile').hidden=view!=='personagem';$('craft').hidden=view!=='craft';$('sobre').hidden=view!=='sobre';
- const school=['primeiros-passos','glossario','comparar','ascendencias'].includes(view);
+ const school=['primeiros-passos','glossario','comparar','ascendencias','stash'].includes(view);
  $('nxSchool').hidden=!school;
  for(const b of document.querySelectorAll('.mainnav [data-page]'))b.setAttribute('aria-current',b.dataset.page===(school?'ajuda':view)?'page':'false');
  $('later').hidden=view!=='campanha';
  $('en').setAttribute('aria-pressed',state.lang===0);$('pt').setAttribute('aria-pressed',state.lang===1);
  document.title=navPages[view]+' · NTE';
  if(view==='primeiros-passos')nxRead();
+ if(view==='stash')stPage();
  if(view==='ascendencias')acPage();
  if(view==='glossario')nxGlossary();
  if(view==='comparar')nxCompare();
@@ -3326,7 +3508,7 @@ function showSupport(){
  '<div class="row supportTop"><button class="chip" data-page="personagem">'+crest(state.cls)+'<span><b>'+currentTitle()+'</b><small>'+tx(b.title)+'</small></span>'+icon('edit')+'</button>'+phaseControl(stage)+'</div>'+
  '<div class="helpLayout"><div class="helpNav">'+questionButtons()+'</div><article id="solution" class="guideBlock"><div class="row"><h2>'+info.title+'</h2><span class="counter">'+count+' de '+info.steps.length+'</span></div><div class="progress"><div style="width:'+count/info.steps.length*100+'%"></div></div>'+
  info.steps.map(([title,txt],i)=>'<div class="task '+(checked(i)?'done':'')+'"><button class="box" data-teststep="'+stepKey(i)+'" role="checkbox" aria-label="'+title+'" aria-checked="'+checked(i)+'"><span>'+icon('check')+'</span></button><div class="tasktext"><strong>'+title+'</strong><p class="desc">'+tx(txt)+'</p></div></div>').join('')+
- '<div class="helpFoot">'+(problem<3?'<button class="more" data-page="craft/meu-item">Avaliar equipamento '+icon('arrow')+'</button>':'')+(jump?'<button class="more" data-objective="'+(jump.atlas?'atlas:0':'camp:'+jump.id)+'">Ver recompensa '+icon('arrow')+'</button>':'')+(b.general?'<button data-viewclass class="more">Builds da classe '+icon('arrow')+'</button>':'<button data-detail="'+b.id+'" class="more">Conferir build '+icon('arrow')+'</button>')+'</div></article></div>';
+ '<div class="helpFoot">'+(problem===2?nxLink('stash','Organizar o baú'):problem===3?nxLink('ascendencias/provas','Provas de ascendência'):'')+(problem<3?'<button class="more" data-page="craft/meu-item">Avaliar equipamento '+icon('arrow')+'</button>':'')+(jump?'<button class="more" data-objective="'+(jump.atlas?'atlas:0':'camp:'+jump.id)+'">Ver recompensa '+icon('arrow')+'</button>':'')+(b.general?'<button data-viewclass class="more">Builds da classe '+icon('arrow')+'</button>':'<button data-detail="'+b.id+'" class="more">Conferir build '+icon('arrow')+'</button>')+'</div></article></div>';
 }
 
 function visitIssue(index){
@@ -3798,7 +3980,7 @@ function aaArticle(r){
  '<article><header class="aaTitle">'+aaBadge(r)+'<div><div class="small">'+aaGroups[r.group]+' · '+(r.id==='floresta'?'Histórico':'Versão 1.0')+'</div><h1>'+aaName(r)+'</h1><p>'+tx(r.summary)+'</p><button class="aaJumpSources" data-sources>'+icon('book')+' Leituras e vídeos</button></div></header>'+
  '<nav class="aaFlow" aria-label="Etapas do encontro">'+top+'</nav>'+
  '<div class="aaColumns"><div class="aaMain">'+aaBox('Como reconhecer',r.look,'aaLook','route',aaExample(r))+
- (r.id==='provas'?nxLink('ascendencias/provas','Ver qual prova dá meus próximos pontos'):'')+
+ (r.id==='provas'?'<div class="acJump">'+nxLink('ascendencias/provas','Minhas provas')+nxLink('ascendencias/provas/3','3ª ascendência')+nxLink('ascendencias/provas/4','4ª ascendência')+'</div>':'')+
  (sim?aaSimulator():'')+
  '<section class="aaSteps"><h2>O que fazer</h2><ol>'+steps+'</ol></section><div class="aaMore"><div class="row"><h2>Detalhes e exceções</h2>'+advanced+'</div>'+extra+'</div></div>'+
  '<aside class="aaSide">'+aaBox('O que você ganha',r.reward,'aaWins','star')+aaBox('Antes de arriscar',r.risk,'aaRisk','shield')+aaResources(r)+'</aside></div></article>'+
@@ -4299,7 +4481,7 @@ function exJump(){
  atualiza();
  $('exSources').onclick=renderInfo;
  document.querySelector('.exFoot a[href="#sugestoes"]').addEventListener('click',()=>{
-  const topic=['primeiros-passos','glossario','comparar','ascendencias'].includes(view)?'ajuda':view;
+  const topic=['primeiros-passos','glossario','comparar','ascendencias','stash'].includes(view)?'ajuda':view;
   if(!fields.disabled&&!msg.value&&Array.from(area.options).some(o=>o.value===topic)){
    area.value=topic;
    alterar();
@@ -4446,7 +4628,7 @@ for(const [k,[label,source,action,risk]] of Object.entries(cfCoins)){
 const nxById=new Map(nxTerms.map(t=>[t.id,t]));
 const nxTitle=t=>t.names[state.lang]||t.names[0];
 const nxAlt=t=>t.names[1-state.lang]||t.names[0];
-const nxTabs=[['primeiros-passos','book','Primeiros passos'],['ascendencias','tree','Ascendências'],['glossario','gem','Glossário'],['comparar','scale','Comparar itens'],['ajuda','help','Dificuldades']];
+const nxTabs=[['primeiros-passos','book','Primeiros passos'],['ascendencias','tree','Ascendências'],['stash','chest','Abas do baú'],['glossario','gem','Glossário'],['comparar','scale','Comparar itens'],['ajuda','help','Dificuldades']];
 function nxNav(){
  return '<nav class="nxTabs" aria-label="Guias para iniciantes">'+nxTabs.map(([key,ic,title])=>`<a aria-current="${view===key?'page':'false'}" href="#${key}">${icon(ic)}${title}</a>`).join('')+'</nav>';
 }
@@ -4692,7 +4874,7 @@ function nxPerson(){
 function nxBook(){return `<img alt="" aria-hidden="true" class="nxBook" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDAgMjMyIiBmaWxsPSJub25lIj4KPGRlZnM+CjxsaW5lYXJHcmFkaWVudCBpZD0icGFnZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzc0NTUzNyIvPjxzdG9wIG9mZnNldD0iLjA4NSIgc3RvcC1jb2xvcj0iI2Q1YWQ2ZCIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiNmNWRiYTEiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZmNlYWM3Ii8+PHN0b3Agb2Zmc2V0PSIuOTciIHN0b3AtY29sb3I9IiNiNThiNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4YTY4M2QiLz48L2xpbmVhckdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9ImNvdmVyIiB4Mj0iLjYiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjOTM2NzM0Ii8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiMzMjJiMjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMTBmMTIiLz48L2xpbmVhckdyYWRpZW50Pgo8cmFkaWFsR3JhZGllbnQgaWQ9ImhhbG8iPjxzdG9wIHN0b3AtY29sb3I9IiM3ZGU0Y2UiIHN0b3Atb3BhY2l0eT0iLjU1Ii8+PHN0b3Agb2Zmc2V0PSIuNTMiIHN0b3AtY29sb3I9IiMzNjgwN2EiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjA1YTVmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50Pgo8bGluZWFyR3JhZGllbnQgaWQ9InNwYXJrIiB4Mj0iLjIiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmN2Q5Ii8+PHN0b3Agb2Zmc2V0PSIuNiIgc3RvcC1jb2xvcj0iI2VmYzg4NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E4NzQzOCIvPjwvbGluZWFyR3JhZGllbnQ+CjxnIGlkPSJsZWFmIj4KIDxwYXRoIGQ9Ik0yMTkgMTM3UTE2MyAxMDAgMTA1IDExM0w2MiAxODVRMTQ0IDE3NiAyMjAgMjA5WiIgZmlsbD0idXJsKCNjb3ZlcikiIHN0cm9rZT0iI2NjOTI1NiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiA8cGF0aCBkPSJNMjE5IDE5N0w3OCAxNzYgMTA4IDExNlExNjcgMTAxIDIxOSAxMzVaIiBmaWxsPSIjOWI2NzNhIiBzdHJva2U9IiNmNmNkODUiIHN0cm9rZS13aWR0aD0iMyIvPgogPHBhdGggZD0iTTIyMCAxOThRMTU2IDE2NiA3OCAxNzVMODMgMTY2UTE1NyAxNTkgMjIwIDE5MFoiIGZpbGw9IiM3NDQ1MjUiIHN0cm9rZT0iI2VjYmQ3YyIvPgogPHBhdGggZD0iTTIyMCAxOTJRMTY2IDE1NyA4MiAxNjhMMTEzIDEwNFExNzcgOTAgMjIwIDEzM1oiIGZpbGw9InVybCgjcGFnZSkiIHN0cm9rZT0iI2ZmZjBiZiIgc3Ryb2tlLXdpZHRoPSIxLjciLz4KIDxwYXRoIGQ9Ik0yMTQgMTgxUTE2NSAxNDkgOTQgMTU5TDExNyAxMTFRMTc2IDEwMyAyMTQgMTM2WiIgc3Ryb2tlPSIjOTM2MjM5IiBzdHJva2Utd2lkdGg9IjEuNDUiLz4KIDxwYXRoIGQ9Ik0xMTIgMTQ1UTE2MiAxMzggMjA0IDE2MU0xMTcgMTM5UTE2MiAxMzMgMjA0IDE1Nk0xMjEgMTMyUTE2NCAxMjcgMjA0IDE1MU0xMjYgMTI2UTE2OCAxMjEgMjA0IDE0Nk0xNDcgMTE5UTE3OSAxMjEgMjA0IDE0MSIgc3Ryb2tlPSIjODU1OTJkIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS13aWR0aD0iMS44IiBvcGFjaXR5PSIuNjgiLz4KIDxwYXRoIGQ9Ik0xMTkgMTExbDE0IDItMTggOVogTTk1IDE1OGwxNS0xMi0yIDExWiIgZmlsbD0iIzllNmIzNiIvPgo8L2c+PC9kZWZzPgo8ZWxsaXBzZSBjeD0iMjIwIiBjeT0iMTE1IiByeD0iMjA5IiByeT0iMTIwIiBmaWxsPSJ1cmwoI2hhbG8pIi8+CjxnIHN0cm9rZT0iI2RmYTk1ZCI+PGNpcmNsZSBjeD0iMjIwIiBjeT0iMTE2IiByPSIxMDMiIG9wYWNpdHk9Ii4zMiIvPjxjaXJjbGUgY3g9IjIyMCIgY3k9IjExNiIgcj0iOTMiIHN0cm9rZS1kYXNoYXJyYXk9IjEgNiIgc3Ryb2tlLXdpZHRoPSI0IiBvcGFjaXR5PSIuNjUiLz48Y2lyY2xlIGN4PSIyMjAiIGN5PSIxMTYiIHI9Ijg1IiBvcGFjaXR5PSIuNDIiLz48cGF0aCBkPSJNMjcgMTUxIDExMCA2OSAxNzEgMTEwIDIzMyAyMCAzNDQgMTI0IDM5NyA1M005MCA1MiAxNDIgMTE0IDIxMCA3MiAyOTggNTYgMzY2IDE1OCIgb3BhY2l0eT0iLjI5Ii8+PC9nPgo8ZyBmaWxsPSIjZjlkOTlhIj48Y2lyY2xlIGN4PSIxMTAiIGN5PSI2OSIgcj0iMyIvPjxjaXJjbGUgY3g9IjM5NyIgY3k9IjUzIiByPSIyIi8+PGNpcmNsZSBjeD0iMzQzIiBjeT0iMTI0IiByPSIzIi8+PGNpcmNsZSBjeD0iMjk4IiBjeT0iNTYiIHI9IjMiLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjUyIiByPSIyIi8+PHBhdGggZD0ibTcwIDg0IDIgMTIgMTEgMi0xMSAyLTIgMTMtMi0xMy0xMS0yIDExLTJ6bTI4OC0zNSAyIDEyIDEwIDItMTAgMi0yIDEyLTItMTItMTAtMiAxMC0yem0tMTkzLTggMiAxMSA5IDItOSAyLTIgMTAtMi0xMC0xMC0yIDEwLTJ6Ii8+PC9nPgo8dXNlIGhyZWY9IiNsZWFmIi8+PHVzZSBocmVmPSIjbGVhZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDQwIDApIHNjYWxlKC0xIDEpIi8+CjxwYXRoIGQ9Ik0yMDQgMTk0UTIyMCAxOTggMjM2IDE5NEwyMzIgMjA4IDIyMCAyMTYgMjA4IDIwOFoiIGZpbGw9InVybCgjY292ZXIpIiBzdHJva2U9IiNmNGM1NzgiIHN0cm9rZS13aWR0aD0iMiIvPgo8cGF0aCBkPSJtMjIwIDE5OCA2IDctNiA2LTYtNloiIGZpbGw9IiNhNWY4ZGEiLz4KPHBhdGggZD0iTTI3NiAxMzUgMzEwIDIwNGwtMTYtNS01IDE0LTI1LTc1WiIgZmlsbD0iIzhjMzQyYiIgc3Ryb2tlPSIjZjBiNjY2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgo8cGF0aCBkPSJtMjcwIDEzOSAyNCA1NyIgc3Ryb2tlPSIjYzA1ZjNjIiBzdHJva2Utd2lkdGg9IjMiLz4KPHBhdGggZmlsbD0idXJsKCNoYWxvKSIgZD0iTTgwIDEwN2gyODB2OTBIODB6Ii8+CjxwYXRoIGQ9Ik0yMjAgOSAyMzMgNjggMjg3IDgyIDIzMyA5NSAyMjAgMTY1IDIwNyA5NSAxNTMgODIgMjA3IDY4WiIgc3Ryb2tlPSJ1cmwoI3NwYXJrKSIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSIjMTQzYTQwIi8+CjxwYXRoIGQ9Ik0yMjAgMTNWODJMMjA4IDY5Wk0yODIgODJIMjIwbDEyLTEzWk0yMjAgMTYzVjgybDEyIDEyWk0xNTYgODJoNjRsLTEyIDEyWiIgZmlsbD0idXJsKCNzcGFyaykiLz4KPHBhdGggZD0ibTIyMCAzNyAyOSA0NS0yOSA0Ni0yOS00NloiIGZpbGw9IiMxMTNkNDMiIHN0cm9rZT0idXJsKCNzcGFyaykiIHN0cm9rZS13aWR0aD0iNCIvPgo8cGF0aCBkPSJtMjIwIDQ5IDIxIDMzLTIxIDM0LTIxLTM0WiIgZmlsbD0iIzU2YzBiNyIvPjxwYXRoIGQ9Im0yMjAgNDktOCAzM2gtMTNabTAgMCAyMSAzM2gtMTNaIiBmaWxsPSIjYTlmYmRmIi8+CjxwYXRoIGQ9Im0yMjAgMTE2LTgtMzRoLTEzWm0wIDAgMjEtMzRoLTEzWiIgZmlsbD0iIzI3NzQ3MyIvPjxwYXRoIGQ9Im0yMjAgNDkgOCAzMy04IDM0LTgtMzRaIiBmaWxsPSIjZWNmZmRmIi8+Cjwvc3ZnPgo=">`}
 function nxHome(){
  $('nxQuick').innerHTML=`<a class="nxStart" href="#primeiros-passos">${nxBook()}<span><small>${nxProgress()?nxProgress()+' de 27 passos marcados':'Começando agora?'}</small><b>${nxProgress()&&nxProgress()<27?'Continuar aprendendo':'Primeiros passos'} ${icon('arrow')}</b></span></a>
- <a href="#ascendencias">${icon('tree')}Ascendências</a> <a href="#glossario">${icon('book')}Glossário</a><a href="#comparar">${icon('scale')}Comparar itens</a>`;
+ <a href="#ascendencias">${icon('tree')}Ascendências</a> <a href="#stash">${icon('chest')}Abas do baú</a> <a href="#glossario">${icon('book')}Glossário</a><a href="#comparar">${icon('scale')}Comparar itens</a>`;
 }
 let nxLastLesson=null;
 function nxRead(){
@@ -4716,7 +4898,7 @@ function nxRead(){
  ${nxPractice(id)}
  <div class="nxTip">${crest(state.cls)}<div><b>${classLabel(state.cls)} · ${tx(b.title)}</b><p class="nxLive">${tip}</p></div></div>
  <details class="nxExample"><summary>${icon('gem')} Ver um exemplo</summary><p class="nxCopy">${example}</p></details>
- <div class="nxTools"><span>Entenda ${nxFlag(word)}</span>${nxLink(link,label)}${id==='trocas'?cfExt('https://www.pathofexile.com/trade2','Comércio oficial'):''}</div>
+ <div class="nxTools"><span>Entenda ${nxFlag(word)}</span>${nxLink(link,label)}${id==='saque'||id==='trocas'?nxLink(id==='saque'?'stash/organizar':'stash/merchant','Abas do baú'):''}${id==='trocas'?cfExt('https://www.pathofexile.com/trade2','Comércio oficial'):''}</div>
  ${[0,1,2].includes(index)?'<details class="nxExample nxProof"><summary>Fontes desta lição</summary><p>Referência do guia · PoE 2 v1.0. Conferimos os cinco bônus permanentes do Ato 1 no PoE2DB em 29/12/2026.</p>'+cfExt('https://poe2db.tw/us/Act_1','PoE2DB · Ato 1')+' &nbsp; '+cfExt('https://poe2db.tw/us/Spirit','PoE2DB · Spirit')+'</details>':''}
  <div class="nxEnds">${index?nxLink(nxLessonUrl(nxLessons[index-1]),'Lição anterior'):'<a class="nxLink" href="#inicio">Voltar ao início</a>'}<a class="cta" href="#${next?nxLessonUrl(next):'atlas'}">${next?(index===8?'Revisar ':'Próxima · ')+next[1]:'Ir para o Atlas'} ${icon('arrow')}</a></div>
  </div></article></div>`;
@@ -4760,6 +4942,11 @@ function nxHits(){
  }
  for(const [id,ic,n] of nxTabs)add(n,'Ajuda',ic,'page',id);
  if(q){
+  add('Abas do baú · ordem de compra','Guia de armazenamento','chest','page','stash','stash tab stashes comprar abas qual priorizar preços iniciante preco promocao premium moeda venda',-1);
+  add('Organizar o baú de graça','Abas do baú','chest','page','stash/organizar','stash gratis afinidades affinities inventario ctrl clique guardar itens');
+  for(const t of stTabs)add(stName(t),'Abas do baú · '+stGroups[t.group],'chest','page','stash/'+t.id,stIndex(t),.25);
+  add('3ª ascendência · 6 pontos','Pontos e provas','route','page','ascendencias/provas/3','terceira ascensao 3 ascensao 3 ascendencia djinn barya ashar chave sekhemas caos chaos 60',-.5);
+  add('4ª ascendência · 8 pontos','Pontos e provas','route','page','ascendencias/provas/4','quarta ultima ascensao 4 ascensao 4 ascendencia zarokh trialmaster tres destinos fate 75',-.5);
   add('Pontos e provas de ascendência','Ascendências','route','page','ascendencias/provas','ascensões ascensão ascender trials ascendancy sekhemas chaos caos como liberar trocar honra balbala barya ultimatum zarokh trialmaster',-.5);
   for(const [cls,keys] of Object.entries(ascByClass))for(const k of keys)add(tx('@'+k),classLabel(cls)+' · Ascendência','tree','page','ascendencias/'+k,nxTranslations('@'+k+' @'+cls)+' '+acData[k][0],-.5);
   for(const [k,n] of Object.entries(navPages))if(!nxTabs.some(a=>a[0]===k))add(n,'Seção','route','page',k);
@@ -5231,44 +5418,88 @@ function acTrial(sek,tier,highlight){
  const name=tx(sek?'@z11':'@z66'),item=tx(sek?(quest?'@z10':'@am135'):(quest?'@z64':'@am136'));
  const [target,level]=acRequirements[tier-1][sek?'sek':'chaos'],demand=tx(target);
  const steps=sek?[
-  quest?'Em <b>@z8</b>, quebre os selos e derrote @z9. Recolha a <b>@z10</b>.':'Procure uma <b>@am135</b> com '+tier+' andares nos mapas ou no comércio.',
-  'Abra a prova pelo mapa do Ato 2. Fale com Balbala e coloque a chave no @acRelics. Equipe relíquias de resistência à perda de @acHonour.',
+  quest?'Em <b>@z8</b>, quebre os selos e derrote @z9. Recolha a <b>@z10</b>.':'Confira se a <b>@am135</b> indica '+tier+' andares e se ainda concede pontos. Essa chave é consumida na tentativa.',
+  'No mapa do Ato 2, selecione <b>@z11</b>. Fale com Balbala e coloque a chave no @acRelics. Use relíquias com @stHonour. Tente chegar a 75% para reduzir a perda de honra.',
   'Evite armadilhas e escolha salas com fontes. Se a barra de @acHonour zerar, a prova acaba mesmo com vida cheia.',
-  final?'Derrote Zarokh no quarto andar. Quando o tempo parar, recolha todas as ampulhetas antes de o ponteiro completar uma volta.':'Derrote o chefe de cada andar até completar o percurso.'
+  tier===3?'Derrote <b>@stSand</b> no terceiro andar. Quando ela mergulhar na areia, continue em movimento e evite os redemoinhos que deixam você lento.':final?'Derrote Zarokh no quarto andar. Quando o tempo parar, recolha todas as ampulhetas antes de o ponteiro completar uma volta.':'Derrote o chefe de cada andar até completar o percurso.'
  ]:[
-  quest?'Em <b>@z61</b>, quebre os pilares onde @z62 pousar. Derrote a quimera e recolha o <b>@z64</b>.':'Procure um <b>@am136</b> de '+(tier===2?'7':'10')+' rodadas nos mapas ou no comércio.',
+  quest?'Em <b>@z61</b>, quebre os pilares onde @z62 pousar. Derrote a quimera e recolha o <b>@z64</b>.':'Confira se o <b>@am136</b> indica '+(tier===2?'7':'10')+' rodadas e se ainda concede pontos. Volte a <b>@z61</b> pelo mapa do mundo.',
   'Leve a chave ao altar em <b>@z65</b>, no Ato 3. A cada rodada, escolha uma penalidade. Elas se acumulam até o fim.',
   'Evite penalidades que enfraqueçam sua defesa principal. Leia o objetivo de cada sala e continue até a última rodada exigida.',
-  final?'Após a décima rodada, use os três destinos na porta trancada e derrote <b>@acMaster</b>. Só as dez rodadas rendem até 6 pontos.':'Derrote o chefe da última rodada. Retirar a recompensa antes da hora encerra a tentativa.'
+  tier===3?'Vença a 10ª rodada e use o altar para chegar a 6 pontos. Guarde o destino recebido para a próxima etapa. Você pode encerrar aqui.':final?'Após a décima rodada, use os três destinos na porta trancada e derrote <b>@acMaster</b>. Só as dez rodadas rendem até 6 pontos.':'Derrote o chefe da última rodada. Retirar a recompensa antes da hora encerra a tentativa.'
  ];
  return `<article class="acTrial ${highlight?'acFav':''}">
   <div class="small">${icon(sek?'gem':'torch')} ${highlight?'Caminho sugerido':quest?'Missão da campanha':'Chave comum'} · Ato ${sek?2:3}</div>
   <h3>${name}</h3><p class="acDemand">${demand}</p>
   <div class="acKey"><b>${item}</b><span>${tx('@acLevel')} ${level}</span></div>
   ${acSteps(steps)}
-  ${final&&!sek?`<div class="acFates"><b>O que levar para a porta</b><ul>${['Uxmal · @am137','Bahlak · @am138','Chetza · @am139'].map(v=>`<li>${tx(v)}</li>`).join('')}</ul>O chefe da 10ª rodada determina o destino recebido. Junte um de cada em várias tentativas ou pelo comércio.</div>`:''}
+  ${final&&!sek?`<div class="acFates"><b>O que levar para a porta</b><ul>${['Uxmal · @am137','Bahlak · @am138','Chetza · @am139'].map(v=>`<li>${tx(v)}</li>`).join('')}</ul>O nome do destino na chave indica qual chefe você encontrará na 10ª rodada. Você pode reunir os três em tentativas separadas ou pelo comércio. Se decidir continuar até as salas 20 e 30, encontrará os outros dois chefes com mais penalidades ativas.</div>`:''}
   <button class="nxLink" data-objective="camp:${sek?(quest?'22-0':'23-0'):(quest?'44-0':'45-0')}">${quest?'Ver missão na campanha':'Ver local da prova'} ${icon('arrow')}</button>
  </article>`;
 }
+// Consultar uma etapa não registra pontos. O endereço permite compartilhar a prova exata.
+function acStageGuide(points,tier){
+ const active=points/2+1;
+ const reverse=points>=2&&acTrack().first==='chaos';
+ const sources=[reverse?'Missão do Ato 3':'Missão do Ato 2',reverse?'Missão do Ato 2':'Missão do Ato 3','Chaves de área 60+','Chaves de área 75+'];
+ return `<div class="acStages"><h2>As quatro ascendências</h2><p>Consulte qualquer etapa sem mudar seus pontos. A sequência começa pelas duas missões da campanha.</p>
+ <div class="acStepsNav" role="group" aria-label="Etapa para consultar">${sources.map((text,i)=>`<button data-actier="${i+1}" aria-pressed="${tier===i+1}"><span>${i+1}ª · ${2*i+2} pontos ${i+1<active?icon('check'):i+1===active?icon('star'):''}</span><small>${text}</small></button>`).join('')}</div>
+ ${tier!==active?`<button class="nxLink" data-actier="0">${icon('route')} ${points===8?'Voltar ao resumo':'Voltar à minha próxima prova'}</button>`:''}</div>`;
+}
+const acSituations=['Estou em dúvida','Tenho boas relíquias','Perco muita honra','Já tenho os três destinos'];
+function acDecision(tier,choice){
+ const last=tier===4,chaos=choice===2||choice===3;
+ const sekReason=last?'Se já terminou três andares com honra de sobra, aproveite as mesmas relíquias. Uma única @am135 de quatro andares permite enfrentar Zarokh sem juntar três destinos.':'A chave de três andares exige área 60 ou superior. Você pode conseguir os 6 pontos antes de enfrentar uma prova de nível 75, e as relíquias ajudam nas próximas tentativas.';
+ const chaosReason=last?'Se já reuniu os três destinos e aguenta dez rodadas com penalidades, abra a porta para @acMaster. Essa rota evita a barra de honra e a corrida contra o relógio de Zarokh.':'Se você costuma receber muitos golpes e perde a honra antes de chegar ao chefe, o Caos pode funcionar melhor. Sua defesa precisa aguentar as penalidades acumuladas e uma área de nível 75 ou mais.';
+ const verdict=[
+  last?'Começaria pelas Sekhemas se a terceira prova foi tranquila. Se faltou honra, junte os destinos para o Caos.':'Começaria pelas Sekhemas. Treine a luta de Ashar no terceiro andar e guarde as relíquias para a próxima prova.',
+  'Aproveite suas relíquias. Priorize @stHonour e velocidade de movimento para desviar das armadilhas.',
+  last?'Escolha o Caos se sua build aguenta as penalidades. Junte os três destinos antes de entrar.':'Considere o Caos quando estiver pronto para uma área 75+. Até lá, equipe relíquias de resistência à perda de honra e tente as Sekhemas.',
+  'Você já reuniu os três itens que tornam a rota do Caos mais trabalhosa. Guarde-os para a porta após a décima rodada.'
+ ][choice];
+ return `<section class="acDecision">
+  <div class="small">Qual prova fazer?</div>
+  <div class="acWays" role="group" aria-label="O que combina com sua tentativa?">${acSituations.slice(0,last?4:3).map((v,i)=>`<button data-acway="${i}" aria-pressed="${i===choice}">${v}</button>`).join('')}</div>
+  <div class="acVerdict">${icon(chaos?'torch':'gem')}<div><h3>${tx(chaos?'@z66':'@z11')}</h3><p>${tx(verdict)}</p></div></div>
+  <div class="acReasons"><p><b>Por que Sekhemas?</b>${tx(sekReason)}</p><p><b>Por que ${state.lang?'Caos':'Chaos'}?</b>${tx(chaosReason)}</p></div>
+ </section>`;
+}
 function acPlanner(){
- const {points,first}=acTrack(),sekFirst=first==='sek',half=points===2,full=points===8;
+ const {points,first}=acTrack(),sekFirst=first==='sek',half=points===2;
+ const [,,page,option]=location.hash.split('/');
+ const tier=['1','2','3','4'].includes(page)?Number(page):points/2+1;
+ const full=tier===5,third=tier===3,last=tier===4;
+ const choice=tier>=3&&Number.isInteger(+option)&&+option>=0&&+option<=(last?3:2)?+option:0;
  const rows=acTotals.map(n=>`<button data-acpoint="${n}" aria-label="${n} pontos obtidos" aria-pressed="${n===points}" class="${n<=points?'acReached':''}"><span>${n}</span></button>`).join('');
- const hint=['A primeira prova fica no Ato 2. Se já chegou ao Ato 3, você também pode começar pela prova do Caos.','O caminho mais curto costuma ser a outra missão da campanha. Para repetir a mesma prova, use uma chave de dificuldade maior.','Escolha uma das duas chaves comuns abaixo. As chaves de missão já não dão pontos novos.','Escolha um dos dois chefes finais. Se for pelo Caos, reúna os três destinos antes de entrar.','Você já obteve os quatro pares. Abra a árvore de passivas e confira se ainda há pontos livres.'][points/2];
- const tier=points/2+1;
+ const hint=[
+  'Você pode começar pelas Sekhemas no Ato 2 ou pelo Caos no Ato 3. Uma missão bem-sucedida já libera a escolha da especialização.',
+  'Faça a outra missão da campanha para chegar a 4 pontos. Se preferir repetir a mesma prova, use uma chave de dificuldade maior.',
+  'Procure uma @am135 de 3 andares em áreas de nível 60 a 74, inclusive no fim da campanha, ou um @am136 de 10 rodadas em mapas de nível 75+. As chaves das missões rendem até 4 pontos no total.',
+  'Em mapas de nível 75+, procure uma @am135 de 4 andares ou um @am136 de 10 rodadas. Para os 8 pontos, derrote Zarokh ou @acMaster. No Caos, também leve os três destinos diferentes para abrir a porta após a 10ª rodada.',
+  'Você já obteve os quatro pares. Abra a árvore de passivas e confira se ainda há pontos livres.'
+ ][tier-1];
  const campaign=!state.ascTrack?.[state.cls]&&(state.done['23-2']||state.done['45-1']);
-
+ const chaos=choice===2||choice===3;
+ const routes=()=>tier===1&&!sekFirst&&points>=2?acTrial(false,1,true)+acTrial(true,1,false):tier===2&&sekFirst?acTrial(false,1,true)+acTrial(true,2,false):chaos?acTrial(false,tier,true)+acTrial(true,tier,false):acTrial(true,tier===2?1:tier,true)+acTrial(false,tier,false);
  return `<div class="acPlanner">
   <section class="acProgress"><div><div class="small">${currentTitle()}${state.id?' · '+classLabel(state.cls):''}</div>
    <h2>Quantos pontos você já ganhou?</h2><p>Inclua os que já gastou na ascendência. ${campaign?'Você já marcou uma prova na campanha. Confirme o total da árvore aqui.':'Selecione o total para atualizar a próxima etapa.'}</p></div>
    <div class="acMeter"><div role="group" aria-label="Total de pontos de ascendência" style="--fill:${points*12.5}%">${rows}</div><p>${points} de 8 pontos · ${points/2} de 4 etapas</p></div>
    ${half?`<div class="acFirst" role="group" aria-label="Primeira prova"><b>Qual prova você concluiu primeiro?</b><button data-acfirst="sek" aria-pressed="${sekFirst}">Sekhemas</button><button data-acfirst="chaos" aria-pressed="${!sekFirst}">${state.lang?'Caos':'Chaos'}</button></div>`:''}
   </section>
+  ${acStageGuide(points,tier)}
   <section aria-live="polite" class="acPlan">
-   <h2>${full?'Ascendência completa':'Como chegar a '+(points+2)+' pontos'}</h2><p>${hint}</p>
-   ${full?nxLink('ascendencias','Conferir minha especialização'):`<div class="acRoutes">${half&&sekFirst?acTrial(false,1,true)+acTrial(true,2,false):acTrial(true,half?1:tier,points<4)+acTrial(false,tier,false)}</div>
-   <div class="acFinish">${icon('star')}<div><b>Ao terminar a prova</b><p>${tx('Use o @acAltar na sala de recompensas. ')}${points?'':'Na primeira vez, escolha sua especialização. '}Confira os pontos recebidos na árvore e atualize o total acima.</p></div></div>`}
+   <h2>${full?'Ascendência completa':tier+'ª ascendência · Como chegar a '+(tier*2)+' pontos'}</h2><p>${tx(hint)}</p>
+   ${third||last?`<p class="acLocation">${tx('As chaves podem cair de monstros ou ser compradas de outros jogadores. Confira @acLevel, @acTrials e o aviso de pontos no item. Use a chave das Sekhemas no Ato 2 e a do Caos no Ato 3.')}</p>${acDecision(tier,choice)}`:''}
+   ${full?nxLink('ascendencias','Conferir minha especialização'):`<div class="acRoutes">${routes()}</div>
+   <div class="acFinish">${icon('star')}<div><b>Ao terminar a prova</b><p>${tx('Use o @acAltar na sala de recompensas. ')}${tier===1?'Na primeira vez, escolha sua especialização. ':''}Confira os pontos recebidos na árvore e atualize o total acima.</p></div></div>`}
   </section>
  </div>`;
+}
+function acPreview(tier,way,focus){
+ const path=tier?'/'+tier+(way?'/'+way:''):'';
+ history.replaceState(null,'','#ascendencias/provas'+path);
+ acPage();document.querySelector(focus)?.focus({preventScroll:true});
 }
 function acQuestions(){
  const list=[
@@ -5279,7 +5510,7 @@ function acQuestions(){
   ['Como o guia acompanha meu personagem?','O registro é manual. Seus pontos ficam neste navegador, separados por perfil e classe. Editar o guia não altera o jogo nem marca objetivos da campanha. Em Meu personagem, você pode exportar e importar o progresso.']
  ];
  return `<section class="acFAQ"><h2>Dúvidas frequentes</h2>${acSummary()}${list.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}
- <div class="acSources">${nxLink('atlas/mecanicas/provas','Mais dicas e vídeos das provas')}${cfExt(acWiki+'Ascension_Trials','Provas na Wiki')}${cfExt(acWiki+'Ascendancy_class','Classes na Wiki')}${cfExt('https://poe2db.tw/us/Ascendancy_class','Passivas no PoE2DB')}</div></section>`;
+ <div class="acSources">${nxLink('atlas/mecanicas/provas','Mais dicas e vídeos das provas')}${cfExt(acWiki+'Ascension_Trials','Provas na Wiki')}${cfExt(acWiki+'Djinn_Barya','Chaves das Sekhemas')}${cfExt(acWiki+'Inscribed_Ultimatum','Chaves do Caos')}${cfExt(acWiki+'Ascendancy_class','Classes na Wiki')}${cfExt('https://poe2db.tw/us/Ascendancy_class','Passivas no PoE2DB')}</div></section>`;
 }
 function acPage(){
  const sub=location.hash.split('/')[1],plan=sub==='provas',peek=Object.keys(ascByClass).find(c=>ascByClass[c].includes(sub));
@@ -5287,7 +5518,7 @@ function acPage(){
  const root=$('nxSchool');
  root.innerHTML=nxNav()+`<section class="acHero">${acAltarArt()}<div class="small">Evolução do personagem · PoE 2 · 1.0</div><h1>Ascendências</h1><p>Uma ascendência é uma especialização da sua classe. Complete provas para liberar uma árvore própria com até <strong>8 pontos</strong>, ganhos em pares.</p></section>
  <nav class="acTabs" aria-label="Guia de ascendências"><a href="#ascendencias" aria-current="${plan?'false':'page'}">${icon('tree')}Qual escolher?</a><a href="#ascendencias/provas" aria-current="${plan?'page':'false'}">${icon('route')}Pontos e provas <b>${acTrack().points}/8</b></a></nav>
- ${plan?acPlanner():acCompare(cls,key)}${acQuestions()}`;
+ ${plan?acPlanner():acCompare(cls,key)+ '<div class="acJump acShortcuts">'+nxLink('ascendencias/provas/1','Provas da campanha')+nxLink('ascendencias/provas/3','3ª ascendência · 6 pontos')+nxLink('ascendencias/provas/4','4ª ascendência · 8 pontos')+'</div>'}${acQuestions()}`;
  if(!plan)$('acClass').onchange=e=>acShow(acActive(e.target.value),'#acClass');
  if($('acSave'))$('acSave').onclick=()=>{
   openPerson(!!state.id);
@@ -5302,15 +5533,261 @@ function acShow(k,focus){
 $('nxSchool').addEventListener('click',ev=>{
  if(view!=='ascendencias')return;
  const btn=ev.target.closest('button');if(!btn)return;
- const {acpick,acpoint,acfirst}=btn.dataset;
+ const {acpick,acpoint,acfirst,actier,acway}=btn.dataset;
+ if(actier!=null){acPreview(Number(actier),0,actier==='0'?'.acStepsNav [aria-pressed=true]':'[data-actier="'+actier+'"]');return}
+ if(acway!=null){acPreview(document.querySelector('.acStepsNav [aria-pressed=true]').dataset.actier,Number(acway),'[data-acway="'+acway+'"]');return}
  if(acpick){acShow(acpick,'[data-acpick="'+acpick+'"]');return}
  if(acpoint==null&&!acfirst)return;
  const track={...acTrack()};
  if(acpoint!=null)track.points=Number(acpoint);
  if(acfirst)track.first=acfirst;
  state.ascTrack??={};state.ascTrack[state.cls]=track;
- save();acPage();
+ save();history.replaceState(null,'','#ascendencias/provas');acPage();
  document.querySelector(acfirst?'[data-acfirst="'+acfirst+'"]':'[data-acpoint="'+acpoint+'"]')?.focus({preventScroll:true});
+});
+
+// Abas disponíveis no PoE 2. Pontos de referência por unidade, sem consultar a conta do jogador.
+Object.assign(dict,{
+ stBa:'Stash|Baú',stWays:'Waystones|Pedras-guia',stAffinity:'Affinities|Afinidades',stCoin:'Exalted Orb|Orbe Exaltado',stChaos:'Chaos Orb|Orbe do Caos',stTablet:'Precursor Tablet|Tábua Precursora',stRune:'Runes|Runas',stCore:'Soul Cores|Núcleos de Alma',stGem:'Uncut Skill Gem|Gema de Habilidade Bruta',stCharm:'Charms|Patuás',stOmen:'Omens|Presságios',stEmotion:'Liquid Emotions|Emoções Líquidas',stCat:'Catalysts|Catalisadores',stLog:'Expedition Logbooks|Diários de Expedição',stBone:'Preserved Bones|Ossos Preservados',stHideout:'Hideout|Refúgio',stRelic:'Relic Locker|Armário de Relíquias',stOnly:'Remove-only|Somente retirada',stGuild:'Guild Stash|Baú da Guilda',stFolder:'Folder|Pasta',stGold:'Gold|Ouro',stMarket:'Currency Exchange|Câmbio de Moedas',stPublic:'Public|Pública',stShop:'Shop|Loja',stMenu:'Stash Tabs|Abas do Baú',stHonour:'Honour Resistance|Resistência à perda de Honra',stSand:'Ashar, the Sand Mother|Ashar, a Mãe da Areia'
+});
+const stGroups=['Espaço e vendas','Moedas e Atlas','Itens e coleção','Mecânicas'];
+const stTabs=[
+ ['normal',0,'Stash Tab','Aba comum',0,0,'A conta começa com quatro abas de 12 × 12 espaços. Cabem itens de vários tipos, inclusive armas e armaduras.','Separe as moedas do equipamento e use afinidades para organizar os depósitos.','Comece aqui. Personagens da mesma conta, liga e modo compartilham o conteúdo.'],
+ ['currency',1,'Currency Stash Tab','Aba de moedas',75,60,'Agrupa moedas de criação em espaços próprios com pilhas grandes. Tem espaços extras e um lugar para a peça que você quer modificar.','Junte @stCoin e @stChaos e veja quanto pode gastar no próximo item.','É a primeira compra que sugiro quando as pilhas já ocupam sua aba comum. O @stGold do personagem fica fora dela.'],
+ ['map',1,'Map Stash Tab','Aba de mapas',150,120,'Separa @stWays por tier, o grau de dificuldade do mapa. Cada tier tem seis divisões de até 96 pedras.','No Atlas, separe as pedras prontas para jogar das que ainda vai melhorar.','Priorize quando rodar vários mapas. As tábuas e chaves das provas têm espaço na aba de fragmentos.'],
+ ['fragment',1,'Fragment Stash Tab','Aba de fragmentos',75,55,'Reúne fragmentos de encontros, tábuas e chaves das provas de ascendência.','Guarde @stTablet, @am135 e @am136. Antes de retirar uma chave, veja a dificuldade indicada nela.','Boa depois da aba de mapas se você acumula entradas de chefes, tábuas ou chaves. Pode evitar várias compras especializadas.'],
+ ['merchant',0,"Merchant’s Tab",'Aba de mercador',40,30,'Serve para vender itens pela Ange, inclusive quando você estiver offline. O comprador conclui a compra pelo preço anunciado.','No Ato 4, encontre Ange em Kingsmarch, convide-a ao @stHideout e abra a loja com ela. Defina o preço de cada item e recolha os ganhos com Ange.','Priorize se quer vender equipamentos sem combinar a troca. Para comprar de outros jogadores ou usar o @stMarket, você dispensa essa aba.'],
+ ['upgrade',0,'Upgrade to Premium Stash Tab','Melhoria para aba premium',15,10,'Converte uma aba comum elegível em premium. O número de espaços continua igual.','Renomeie, escolha uma cor e, se quiser anunciar itens para troca direta, marque a aba como @stPublic e defina preços.','É a opção econômica para anunciar e negociar em pessoa. Se precisa de mais espaço ou de vendas offline, escolha outra opção.'],
+ ['premium',0,'Premium Stash Tab','Aba premium',40,30,'Acrescenta uma aba de 12 × 12 que aceita nome e cor personalizados. O modo público permite anunciar itens para troca direta.','Crie uma aba de venda e defina o preço individual ou um valor para a aba toda. Responda ao comprador para concluir a troca.','Vale se você quer espaço novo e anúncios. Mantenha os itens de uso pessoal em uma aba privada.'],
+ ['extra',0,'Extra Stash Tab','Aba comum extra',30,20,'Adiciona outra grade de 12 × 12 espaços para itens variados, com as mesmas funções de uma aba inicial.','Use uma para guardar bases de equipamento da próxima build.','Serve para uma pequena falta de espaço. Não traz preços públicos nem as pilhas grandes de uma aba de moedas.'],
+ ['quad',0,'Premium Quad Stash Tab','Aba premium quádrupla',150,120,'Oferece uma grade de 24 × 24, o espaço de quatro abas comuns em uma só tela, com funções premium.','Deposite os itens de vários mapas e faça uma triagem no fim da sessão.','Os quadrados ficam menores na tela. Só vale se você guarda muito equipamento e consegue revisar a aba com frequência.'],
+ ['gem',2,'Gem Stash Tab','Aba de gemas',40,30,'Guarda até 500 gemas e permite ordenar por nível ou qualidade.','Separe uma @stGem para outra classe e encontre gemas pela faixa de nível.','Faz mais diferença para quem troca de build ou mantém vários personagens. Primeiro descarte as repetidas sem uso.'],
+ ['flask',2,'Flask Stash Tab','Aba de frascos',40,30,'Agrupa até 500 frascos e @stCharm, com ordenação por tipo, nível ou qualidade.','Compare frascos de vida e separe opções de proteção para lutas específicas.','Baixa prioridade se você mantém apenas um conjunto reserva.'],
+ ['unique',2,'Unique Collection Tab','Aba de coleção de únicos',140,110,'Mostra a coleção de equipamentos únicos, os que faltam e um espaço para cada tipo.','Guarde o melhor exemplar de cada peça e compare com o próximo que cair.','Boa para colecionadores. As cópias repetidas de um mesmo único precisam de outro espaço.'],
+ ['augment',2,'Augment Stash Tab','Aba de aprimoramentos',50,40,'Organiza materiais para encaixes de equipamento em divisões próprias. O nome anterior era Socketables Stash Tab.','Procure @stRune, @stCore e ídolos para completar os bônus da sua peça.','Vale para quem faz muitas trocas de equipamento. Se suas runas ainda cabem numa fileira, pode esperar.'],
+ ['essence',3,'Essence Stash Tab','Aba de essências',40,30,'Separa as essências usadas para criar itens e inclui um espaço para a peça que vai receber a melhoria.','Compare as essências que garantem um tipo de bônus antes de gastar uma na arma.','Compre quando fizer criação com essências com frequência. Poucos tipos cabem juntos numa aba comum.'],
+ ['abyss',3,'Abyss Stash Tab','Aba do Abismo',40,30,'Reúne materiais da mecânica do Abismo usados para modificar equipamentos.','Depois de abrir fendas, separe os @stBone para usar no Poço das Almas.','Faz sentido quando o Abismo é uma fonte recorrente de materiais para você.'],
+ ['breach',3,'Breach Stash Tab','Aba da Fenda',40,30,'Separa @stCat, fragmentos, pedras de fenda e recompensas próprias da mecânica.','Encontre os catalisadores para melhorar joias sem misturá-los com as entradas de encontros.','Se você só junta fragmentos, veja primeiro se a aba de fragmentos já resolve.'],
+ ['delirium',3,'Delirium Stash Tab','Aba de Delírio',40,30,'Organiza @stEmotion, fragmentos e entradas do Simulacrum.','Compare as emoções líquidas que vai usar para modificar um amuleto.','Priorize apenas se você faz Delírio repetidamente e acumula várias emoções.'],
+ ['ritual',3,'Ritual Stash Tab','Aba de Ritual',40,30,'Separa @stOmen e itens de acesso ao chefe de Ritual.','Guarde os presságios comprados com tributo e separe os que pretende usar no próximo item.','Boa se você acumula presságios. Os de Expedição ligados aos diários vão na aba daquela mecânica.'],
+ ['expedition',3,'Expedition Stash Tab','Aba de Expedição',40,30,'Organiza @stLog e materiais da forja de runas, como ligas e fundentes.','Junte diários para abrir uma sequência de expedições e separe os materiais de fabricação.','Vale quando você faz escavações e usa a forja com frequência.']
+].map(([id,group,en,pt,price,sale,desc,example,tip])=>({id,group,en,pt,price,sale,desc,example,tip}));
+const stById=new Map(stTabs.map(t=>[t.id,t]));
+const stName=t=>state.lang?t.pt:t.en;
+const stCost=t=>stSale?t.sale:t.price;
+const stOwned=t=>t.id==='normal'||roster.stashOwned?.[t.id]===true;
+const stProfiles={
+ campaign:['Campanha','Está testando o jogo? Use as quatro abas iniciais até identificar o que ocupa mais espaço.',[
+ ['currency','Moedas caem desde o começo. Agrupá-las libera quadrados para armas e armaduras.'],
+ ['map','Espere chegar ao Atlas. Quando suas pedras se misturarem, separar por tier vai poupar tempo entre mapas.'],
+ ['fragment','Deixe por último. Só compre se as chaves e tábuas começarem a encher outra aba.']]],
+ atlas:['Atlas','Separe os itens que usa em todo mapa antes dos materiais de uma única mecânica.',[
+ ['currency','Você usa moedas para preparar mapas e equipamentos. Reúna as pilhas e acompanhe o estoque.'],
+ ['map','Ao fazer mapas em sequência, encontre rápido a próxima pedra na dificuldade certa.'],
+ ['fragment','Concentre as entradas de encontros, as tábuas e as chaves de ascendência em um lugar.'],
+ ['quad','Opcional para sessões longas. Descarregue o saque entre mapas e faça a triagem depois.']]],
+ trade:['Quero vender','Para comprar itens, você pode usar o comércio sem adquirir uma aba. Para vender, escolha o tipo de negociação.',[
+ ['merchant','Para deixar equipamentos à venda mesmo offline, escolha a loja da Ange. Desbloqueie o refúgio e fale com ela no Ato 4.'],
+ ['currency','Ao receber suas vendas, separe as moedas do estoque de equipamentos.'],
+ ['map','Só avance para esta compra se também estiver fazendo vários mapas no Atlas.']]],
+ solo:['Solo sem trocas (SSF)','No modo solo sem trocas, reserve espaço para o que você mesmo encontra e usa.',[
+ ['currency','Guarde as moedas que vai gastar para melhorar as próprias peças.'],
+ ['map','No Atlas, organize as pedras por tier para enxergar onde falta reposição.'],
+ ['fragment','Acumule chaves e entradas de chefes até ter tudo para o encontro.'],
+ ['essence','Opcional se você usa muito as essências para garantir bônus nos próprios itens.']]]
+};
+let stFocus='',stSale=false,stTrade='offline',stQuery='',stGroup=-1;
+
+// Ilustração própria do baú e pictogramas do catálogo.
+function stArt(){
+ const sparks=Array.from({length:49},(_,i)=>`<circle cx="${(i*211+137)%500}" cy="${(i*i*7+23*i+15)%157}" r="${i%5===0?1.5:.9}" opacity="${(i%7+3)/10}"/>`).join('');
+ return `<svg viewBox="0 0 500 200" fill="none" class="stArt" aria-hidden="true">
+ <defs>
+  <radialGradient id="stGlow"><stop stop-color="#a5ffe6"/><stop offset=".46" stop-color="#40958a" stop-opacity=".67"/><stop offset="1" stop-color="#23484c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="stGold" x2=".22" y2="1"><stop stop-color="#fff2c0"/><stop offset=".24" stop-color="#e4b864"/><stop offset=".5" stop-color="#936139"/><stop offset=".8" stop-color="#edc776"/><stop offset="1" stop-color="#9a6633"/></linearGradient>
+  <linearGradient id="stWood" x2="0" y2="1"><stop stop-color="#654130"/><stop offset=".35" stop-color="#432918"/><stop offset="1" stop-color="#130f13"/></linearGradient>
+  <linearGradient id="stBeam" x2="0" y2="1"><stop stop-color="#fffbd0" stop-opacity="0"/><stop offset="1" stop-color="#ffe696" stop-opacity=".9"/></linearGradient>
+  <g id="stHalf">
+   <path fill="#12262a" d="m0 168 52-62 26 16 56-62 8 82 70-4 38 52H0Z"/>
+   <path fill="#0c1b21" d="m0 131 64 12 5-92 18-14 5 107 19 5 14-67 12 73 66-4 2 38H0Z"/>
+   <path d="m69 51 18-14 5 107m19 5 14-67 12 73" stroke="#966d3b"/>
+  </g>
+  <g id="stCoin">
+    <path fill="#845026" stroke="#d7a756" d="M0 0h28v5c-1 5-27 5-28 0Z"/>
+    <ellipse fill="#f1c175" stroke="#ffe6a2" rx="14" ry="4" cx="14"/>
+    <ellipse fill="none" stroke="#a87137" rx="9" ry="2" cx="14"/>
+  </g>
+  <g id="stPile"><use href="#stCoin"/><use href="#stCoin" y="-6"/><use href="#stCoin" y="-12"/></g>
+  <g id="stCrystal"><path fill="#318779" stroke="#87dfbc" d="m0 0 9-32 12-10 6 20L14 3Z"/><path d="m0 0 9-32 12-10-5 16Z" fill="#98efce"/><path d="m14 3 2-29 11 4Z" fill="#164d53"/></g>
+ </defs>
+ <ellipse cx="250" cy="99" rx="248" ry="160" fill="url(#stGlow)"/>
+ <g stroke="#d9b371" opacity=".6"><circle cx="250" cy="112" r="100" stroke-dasharray="1 5"/><circle cx="250" cy="112" r="92"/><path d="M94 109h312M250 2l110 110-110 93-110-93Z"/><path d="m250 14 4 6-4 7-4-7Z" fill="#fae098"/></g>
+ <use href="#stHalf"/><use href="#stHalf" transform="translate(500 0) scale(-1 1)"/>
+ <g fill="#ffe7a6">${sparks}</g>
+ <ellipse cx="250" cy="175" rx="249" ry="32" fill="#0c171b"/>
+ <ellipse cx="250" cy="165" rx="190" ry="37" fill="url(#stGlow)" opacity=".5"/>
+ <use href="#stCrystal" transform="translate(143 158) rotate(-45)"/><use href="#stCrystal" transform="translate(152 161) rotate(-5) scale(1.3)"/>
+ <use href="#stCrystal" transform="translate(350 164) rotate(7) scale(1.6)"/>
+ <path d="m162 113-9-48 12-26 16-5h138l16 5 12 26-9 48Z" stroke="#cba364" stroke-width="3" fill="url(#stWood)"/>
+ <path d="m172 110-10-42 12-20 8-2h136l8 2 12 20-10 42Z" stroke="#a98051" stroke-width="2" fill="#261910"/>
+ <path d="M196 35l-9 27 6 44h-12l-6-44 10-27Zm108 0 9 27-6 44h12l6-44-10-27Z" fill="url(#stGold)"/>
+ <path d="m239 32 5-4h12l5 4v15h-22Z" fill="url(#stGold)"/>
+ <path d="m176 105-19-95 61 74L245 4l15 75 72-60-17 87Z" fill="url(#stBeam)"/>
+ <ellipse cx="250" cy="98" rx="105" ry="34" fill="url(#stBeam)"/>
+ <path fill="#e9b35b" stroke="#ffe2a3" stroke-width="3" d="m163 109 9-9h15l14-7h19l16-10 27 9 27-7 30 14 19 9Z"/>
+ <use href="#stPile" x="184" y="103"/><use href="#stPile" x="277" y="98"/>
+ <path d="m247 102-17-21 20-23 19 23-17 21Z" fill="#38a68d" stroke="#f4ecc0" stroke-width="2"/>
+ <path d="m250 58-3 23-17 0Zm-3 23h22l-17 21Z" fill="#aaffe2"/>
+ <path d="M151 106h198l-8 65-11 7H170l-11-7Z" fill="url(#stWood)" stroke="#bc8845" stroke-width="3"/>
+ <path d="M158 132h184m-183 20h182" stroke="#a57d4a" opacity=".5"/>
+ <path d="M149 104h202v10H149Zm8 57 13 8h160l13-8-1 13-11 6H169l-11-6Z" fill="url(#stGold)"/>
+ <path d="M175 105h15l5 74h-15Zm150 0h-15l-5 74h15Z" fill="url(#stGold)"/>
+ <path d="m250 100 26 21-26 35-26-35Z" fill="#1a2927" stroke="url(#stGold)" stroke-width="5"/>
+ <path d="m250 110 10 12-10 18-10-18Z" fill="#9cdfc6" stroke="#f4d68a"/>
+ <use href="#stPile" x="127" y="176"/><use href="#stCoin" x="149" y="181"/><use href="#stCoin" x="216" y="184"/><use href="#stPile" x="334" y="177"/><use href="#stPile" x="363" y="166"/><use href="#stCoin" x="314" y="180"/>
+ <path fill="#ffffdf" d="m207 49 3 12 10 2-10 2-3 12-2-12-10-2 10-2Zm77-23 2 13 10 2-10 3-2 11-3-11-10-3 10-2Zm31 43 2 7 7 2-7 1-2 7-2-7-7-1 7-2Z"/>
+ </svg>`;
+}
+const stDraw={
+ currency:'<ellipse cx="9" cy="6" rx="7" ry="3"/><path d="M2 6v10q1 3 8 3M2 11q1 3 7 3m7-8v3"/><circle cx="16" cy="15.5" r="6"/><path d="m16 13 1.6 2.5-1.6 2.5-1.6-2.5Z"/>',
+ map:'<path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3Zm7-3v17m6-14v17"/>',
+ merchant:'<path d="m2 10 2-7h16l2 7q-3 4-7 0-3 4-6 0-3 4-7 0Zm2 2v9h16v-9m-11 9v-6h6v6M10 3l-1 7m5-7 1 7"/>',
+ fragment:'<path d="M2 9V4h6l2 4-3 4Zm11 1-2-6 11-2-3 9-3 1Zm-3 3 7 3-7 6-5-5Z"/>',
+ quad:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/>',
+ flask:'<path d="M8 3h8m-6 0v6l-6 9q-1 3 3 3h10q4 0 3-3l-6-9V3M7 14h10"/>',
+ essence:'<path d="M12 2q14 14 0 20Q-2 16 12 2Zm0 9q7 7 0 9-7-3 0-9Z"/>',
+ upgrade:'<path d="m4 11 8-8 8 8m-16 9 8-8 8 8"/>',
+ premium:'<path d="m2 5 5 5 5-8 5 8 5-5-3 13H5Zm3 16h14"/>'
+};
+const stSymbol=t=>stDraw[t.id]?`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${stDraw[t.id]}</svg>`:icon(({normal:'chest',extra:'add',unique:'star',augment:'sword',abyss:'torch',delirium:'route',breach:'shield',ritual:'tree',expedition:'book'})[t.id]||'gem');
+
+function stStamp(t){
+ return `<span class="stIcon st${t.group}">${stSymbol(t)}</span>`;
+}
+const stPrice=t=>stCost(t)?stCost(t)+' pts':'Grátis';
+const stHave=t=>`<button class="stHave" role="checkbox" aria-checked="${stOwned(t)}" aria-label="Já tenho ${stName(t)}" data-have="${t.id}"><span>${icon('check')}</span>Já tenho</button>`;
+const stDisclaimer=()=>`<p class="stFine">Pontos da loja por unidade. Estimativas da Wiki, sem atualização em tempo real. Confira o preço no jogo e, se puder, espere uma promoção.</p>`;
+const stSwitch=()=>`<div class="stPrices" role="group" aria-label="Preço de referência"><button data-prices="0" aria-pressed="${!stSale}">Normal</button><button data-prices="1" aria-pressed="${stSale}">Em promoção</button></div>`;
+function stPlan(){
+ const mode=stFocus||(currentStage()?'atlas':'campaign');
+ const [name,advice,items]=stProfiles[mode];
+ const list=items.map(([key,why],i)=>{
+  if(mode==='trade'&&!i&&stTrade==='manual'){
+   const premium=['premium','quad'].map(key=>stById.get(key)).find(stOwned);
+   if(premium)return [premium,'Você já tem uma aba que aceita anúncios. Ative o modo público e coloque preço nos itens que quer negociar.'];
+   return [stById.get('upgrade'),'Para combinar trocas diretamente, basta tornar pública uma aba premium. Se já tem uma disponível para anúncios, pule esta compra.'];
+  }
+  return [stById.get(key),why];
+ });
+ const pending=list.findIndex(([t])=>!stOwned(t));
+ const next=list[pending]?.[0];
+ return `<div class="stPlan">
+  <aside class="stSide">
+   <label for="stFocus">Em que você quer focar?</label>
+   <select id="stFocus">${Object.entries(stProfiles).map(([id,[text]])=>opt(id,text,mode)).join('')}</select>
+   <p>${advice}</p>
+   ${mode==='trade'?`<label for="stTrade">Como quer vender?</label><select id="stTrade">${opt('offline','Com a Ange, mesmo offline',stTrade)}${opt('manual','Troca direta com o jogador',stTrade)}</select>`:''}
+   <div class="stLine"></div><div class="small">Preço de referência</div>${stSwitch()}${stDisclaimer()}
+   <div class="stLine"></div><div class="stStartFree"><div class="small">Antes de comprar</div>
+   <h3>4 abas gratuitas</h3><p>Separe moedas, equipamentos, gemas e itens para revisar. Ative afinidades para mandar cada item ao lugar certo.</p></div>
+   ${nxLink('stash/organizar','Organizar sem gastar')}
+  </aside>
+  <section class="stOrder">
+   <div class="stNext" role="status"><div class="small">${next?'Próxima prioridade · '+name:'Prioridades atendidas'}</div><h2>${next?stName(next):'Guarde seus pontos'}</h2>
+   <p>${next?'Marque as abas que já tem para atualizar a ordem de compra.':'Você já marcou as opções deste roteiro. Só considere outra aba quando souber qual tipo de item está ocupando espaço.'}</p></div>
+   <ol>${list.map(([t,why],i)=>`<li class="${i===pending?'stRecommended':stOwned(t)?'stGot':''}">
+    <div class="stRow"><span class="stNum">${i+1}</span>${stStamp(t)}<h3>${stName(t)}</h3><b>${stPrice(t)}</b></div>
+    <p>${tx(why)}</p>
+    <div class="stBottom">${stHave(t)}${nxLink('stash/'+t.id,'Ver detalhes')}</div>
+   </li>`).join('')}</ol>
+   <div class="stEnd">${nxLink('stash/catalogo','Ver todas as abas')}<small>Marcações locais compartilhadas pelos personagens deste navegador.</small></div>
+  </section>
+ </div>`;
+}
+function stCard(t,full=false){
+ const refs={map:['atlas','Ir ao Atlas'],fragment:['ascendencias/provas','Ver chaves de prova'],merchant:['primeiros-passos/trocas','Aprender sobre trocas'],currency:['craft','Aprender a criar itens'],normal:['stash/organizar','Organizar grátis'],gem:['primeiros-passos/gemas','Entender gemas']};
+ const ref=refs[t.id];
+ return `<article class="stCard" id="stItem-${t.id}">
+  <div class="stRow">${stStamp(t)}<div><div class="small">${stGroups[t.group]}</div><h3>${stName(t)}</h3></div><b>${stPrice(t)}</b></div>
+  <p>${tx(t.desc)}</p>
+  <details ${full?'open':''}><summary>Exemplo e quando vale a pena</summary>
+   <p>${tx(t.example)}</p><p class="stTip">${tx(t.tip)}</p>
+   ${ref?nxLink(...ref):''}
+  </details>
+  <div class="stBottom">${t.price?stHave(t):'<span>Incluída na conta</span>'}${t.price?`<small>${stSale?'Normal · '+t.price:'Promoção · '+t.sale} pts</small>`:''}</div>
+ </article>`;
+}
+function stFilter(){
+ const q=nxClean(stQuery);
+ const rows=stTabs.filter(t=>(stGroup<0||t.group===stGroup)&&(!q||nxTest(stIndex(t),q)));
+ $('stCount').textContent=rows.length+' '+(rows.length===1?'opção':'opções');
+ $('stItems').innerHTML=rows.length?rows.map(t=>stCard(t,!!q)).join(''):`<div class="stEmpty">Nenhuma aba encontrada. <button class="nxLink" data-stclear>Limpar filtros</button></div>`;
+}
+const stIndex=t=>nxClean(nxTranslations([t.en,t.pt,t.desc,t.example,t.tip,stGroups[t.group],t.id==='merchant'?"merchant trade venda vender ange offline":''].join(' ')));
+function stCatalogue(pick){
+ if(pick)return `<section class="stSpot"><div class="stTop">${nxLink('stash/catalogo','Todas as abas')}${stSwitch()}</div>${stCard(pick,true)}${stDisclaimer()}${nxLink('stash','Consultar ordem de compra')}</section>`;
+ return `<section class="stCatalogue">
+ <div class="stTop"><h2>Catálogo de abas</h2>${stSwitch()}</div>
+ <div class="stFilters"><label>${icon('find')}<input id="stQuery" type="search" autocomplete="off" aria-label="Pesquisar abas ou itens" placeholder="Busque uma aba ou item em inglês ou português" value="${safe(stQuery)}"></label>
+ <select id="stGroup" aria-label="Filtrar por uso">${['Todas as categorias',...stGroups].map((v,i)=>opt(String(i-1),v,String(stGroup))).join('')}</select><span id="stCount" role="status"></span></div>
+ ${stDisclaimer()}<div id="stItems"></div></section>`;
+}
+function stFree(){
+ const areas=[['Moedas','@stCoin, @stChaos e essências.','Moedas e essências'],['Equipamento','Armas e peças que você pretende testar.','Itens únicos'],['Gemas e consumíveis','Gemas, frascos, @stCharm e runas.','Gemas, frascos e aprimoramentos'],['Revisar ou mapear','Guarde o saque da sessão. No Atlas, abra espaço para @stWays e chaves.','Mapas e fragmentos']];
+ return `<section class="stFree"><h2>Monte seu baú em três passos</h2>
+ <h3>1. Dê uma função a cada aba</h3><p>Abra o @stBa na cidade ou no @stHideout. As abas comuns usam números. Os títulos abaixo são sugestões para você lembrar o que vai em cada uma.</p>
+ <div class="stShelf">${areas.map(([title,desc,aff],i)=>`<div><b>${i+1}</b><h3>${title}</h3><p>${desc}</p><small>Afinidades sugeridas</small><p>${aff}</p></div>`).join('')}</div>
+ <h3>2. Ative as afinidades</h3>
+ <p>No PC, clique com o botão direito no título da aba e marque as categorias em @stAffinity. No controle, abra as opções da aba pelo comando mostrado no rodapé. Você pode atribuir mais de uma categoria à mesma aba.</p>
+ <div class="stDemo">${icon('gem')}<span>@stCoin</span> ${icon('arrow')} <kbd>Ctrl + clique</kbd> ${icon('arrow')} ${icon('chest')} <span>Aba 1 · Moedas</span></div>
+ <p>Teste com outra aba aberta. No PC, <b>Ctrl + clique</b> envia o item à aba com afinidade, se houver espaço. <b>Ctrl + Shift + clique</b> ignora a afinidade e usa a aba aberta. Itens que já estavam no baú continuam onde estavam.</p>
+ <h3>3. Revise antes de gastar</h3><p>Ao voltar da campanha, esvazie a aba 4. Compare o que pode equipar, venda ou recicle o que sobrou. Se o mesmo tipo de item ocupar várias fileiras toda sessão, procure a aba correspondente.</p>
+ <div class="stEnd">${nxLink('stash','Priorizar minhas compras')}${nxLink('primeiros-passos/saque','Aprender o que guardar')}</div></section>`;
+}
+function stQuestions(){
+ const rows=[
+  ['Onde encontro essas abas no jogo?', 'Abra @stShop e procure @stMenu. Compare o nome com o catálogo, verifique se é uma aba pessoal e confira o preço antes de confirmar. Os pontos da loja são comprados com dinheiro real ou vêm em pacotes. O ouro do jogo não paga essas compras.'],
+  ['As abas valem para outros personagens?','O espaço comprado acompanha a conta nas ligas seguintes. Os itens guardados ficam separados por liga e modo. Se veio do PoE 1, veja antes quais compras compatíveis já apareceram no PoE 2. Confira as restrições de plataforma se também joga no PlayStation.'],
+  ['Qual é a diferença entre Premium e Merchant?', 'Uma aba premium pública anuncia itens para você negociar com o comprador. A aba de mercador funciona na Ange e permite que ele compre mesmo com você offline. Confira preço e moeda antes de anunciar, pois alterações podem ter tempo de espera. Se já tinha Premium antes de 29 de agosto de 2025, confira na conta se ela aceita a conversão permanente em aba de mercador.'],
+  ['Pastas e abas de retirada são compras?', 'Você pode arrastar uma aba sobre outra e criar uma @stFolder para agrupá-las. No fim de uma liga temporária, os itens podem ir para abas @stOnly na liga de destino. Retire o que quer guardar. Essas abas não aceitam novos depósitos.'],
+  ['Onde guardo relíquias e itens da guilda?', 'Use o @stRelic para as relíquias da prova das Sekhemas. Ele é separado do baú pessoal. Já o @stGuild é compartilhado com a guilda conforme as permissões. Deposite nele apenas o que quiser compartilhar.'],
+  ['E os pacotes de abas?', 'Um pacote reúne várias abas. Some o preço das que realmente usaria e compare com o pacote na mesma promoção. Comprar seis abas comuns não aumenta o limite de cada pilha de moedas.'],
+  ['Quais abas do primeiro jogo posso ignorar?', 'As abas de cartas de adivinhação, Delve, Blight e Ultimatum do PoE 1 não servem para organizar este baú. No PoE 2, guarde @am136 e @am135 na aba de fragmentos ou em uma aba comum.']
+ ];
+ return `<section class="acFAQ stFAQ"><h2>Dúvidas sobre o baú</h2>${rows.map(([q,a])=>`<details><summary>${q}</summary><p>${tx(a)}</p></details>`).join('')}
+ <div class="acSources">${cfExt(acWiki+'Stash','Abas e preços na Wiki')}${cfExt(acWiki+'Asynchronous_trading','Vendas pela Ange')}${cfExt('https://poe2db.tw/us/Stash','Compatibilidade no PoE2DB')}</div></section>`;
+}
+function stPage(){
+ const part=location.hash.split('/')[1],pick=stById.get(part),page=pick?'catalogo':part==='organizar'||part==='catalogo'?part:'';
+ const tabs=[['','route','Ordem de compra'],['catalogo','chest','Todas as abas'],['organizar','pack','Organizar grátis']];
+ $('nxSchool').innerHTML=nxNav()+`<section class="acHero stHero">${stArt()}<div class="small">Inventário · PoE 2 · 1.0</div><h1>Abas do baú</h1><p>O <strong>${tx('@stBa')}</strong> guarda seus itens entre as aventuras. Comece com as quatro abas gratuitas e descubra o que vale comprar para o seu jeito de jogar.</p></section>
+ <nav class="acTabs stNav" aria-label="Guia do baú">${tabs.map(([id,ic,n])=>`<a href="#stash${id?'/'+id:''}" aria-current="${page===id?'page':'false'}">${icon(ic)}${n}</a>`).join('')}</nav>
+ <div class="stBody">${page==='organizar'?tx(stFree()):page==='catalogo'?stCatalogue(pick):stPlan()}</div>${stQuestions()}`;
+ if($('stFocus'))$('stFocus').onchange=e=>{stFocus=e.target.value;stRefresh('#stFocus')};
+ if($('stTrade'))$('stTrade').onchange=e=>{stTrade=e.target.value;stRefresh('#stTrade')};
+ if($('stQuery')){
+  $('stQuery').oninput=e=>{stQuery=e.target.value;stFilter()};
+  $('stGroup').onchange=e=>{stGroup=Number(e.target.value);stFilter()};
+  stFilter();
+ }
+}
+function stRefresh(target){
+ const open=[...document.querySelectorAll('.stCard details[open]')].map(node=>node.closest('.stCard').id);
+ stPage();
+ open.forEach(id=>{const details=$(id)?.querySelector('details');if(details)details.open=true});
+ document.querySelector(target)?.focus({preventScroll:true});
+}
+$('nxSchool').addEventListener('click',e=>{
+ if(view!=='stash')return;
+ const button=e.target.closest('button');if(!button)return;
+ const {have,prices,stclear}=button.dataset;
+ if(stById.has(have)){
+  roster.stashOwned??={};
+  if(stOwned(stById.get(have)))delete roster.stashOwned[have];else roster.stashOwned[have]=true;
+  save();stRefresh('[data-have="'+have+'"]');
+ }
+ if(prices!=null){stSale=prices==='1';stRefresh('[data-prices="'+prices+'"]')}
+ if(stclear!=null){stQuery='';stGroup=-1;stRefresh('#stQuery')}
 });
 
 $('nxFinder').innerHTML=icon('find');

@@ -14,11 +14,17 @@ O arquivo `vercel.json` já define a instalação, a compilação e a pasta de s
 
 Depois da conexão, cada envio para a branch de produção, normalmente `main`, inicia uma nova publicação. Para atualizar, salve os arquivos alterados nos mesmos caminhos e confirme as mudanças no GitHub.
 
+## Abas do baú
+
+Abra **Ajuda → Abas do baú** (`#stash`). Em **Organizar grátis**, veja um exemplo com as quatro abas iniciais e como ativar afinidades. Em **Ordem de compra**, escolha campanha, Atlas, vendas ou solo sem trocas. Marque **Já tenho** para adaptar a próxima sugestão. Essas marcações ficam no navegador, são compartilhadas pelos personagens e ficam fora da exportação individual.
+
+Em **Todas as abas**, procure pelo nome de uma aba ou item em inglês ou português. Os preços normais e promocionais são referências da [Wiki de PoE 2](https://www.poe2wiki.net/wiki/Stash). Confira o preço e a disponibilidade na loja do jogo. O guia não acessa a conta nem faz compras.
+
 ## Guia de ascendências
 
 Abra **Ajuda → Ascendências** ou use o atalho na tela inicial depois de escolher a classe. Em **Qual escolher?**, compare os estilos de jogo, confira as passivas na Wiki e veja as builds que já estão no catálogo. Consultar outra classe preserva o personagem ativo.
 
-Em **Pontos e provas**, informe o total recebido no jogo, incluindo os pontos já gastos. Com 2 pontos, indique a primeira prova concluída. O guia mostra onde obter a próxima chave e como chegar ao altar. No fim da página, abra **Quais são os requisitos de cada etapa?** para consultar todas as dificuldades.
+Em **Pontos e provas**, informe o total recebido no jogo, incluindo os pontos já gastos. Com 2 pontos, indique a primeira prova concluída. Consulte qualquer uma das quatro etapas sem alterar esse registro. Na 3ª (`#ascendencias/provas/3`) e na 4ª (`#ascendencias/provas/4`), indique se tem relíquias, se perde muita honra ou se já reuniu os três destinos para comparar as rotas. O guia mostra onde obter as chaves e como chegar aos chefes.
 
 O registro é manual, separado por perfil e classe. Ele acompanha a exportação do progresso. O guia segue as regras da versão 1.0 e usa a [Wiki de PoE 2](https://www.poe2wiki.net/wiki/Ascension_Trials) e o [PoE2DB](https://poe2db.tw/us/Ascendancy_class) como referências. Confira o aviso da chave no jogo antes de usá-la.
 
