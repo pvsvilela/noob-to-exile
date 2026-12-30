@@ -1,11 +1,11 @@
-# NTE
+# Exilinho
 
 Guia de Path of Exile 2 para iniciantes. Na primeira visita, o jogador escolhe o caminho e a classe. As dicas, o glossário, o comparador e as marcações de progresso funcionam sem cadastro.
 
 ## Do GitHub para a Vercel
 
 1. Extraia o ZIP no computador. Abra a pasta onde estão `index.html`, `package.json` e `vercel.json`.
-2. Crie um [repositório no GitHub](https://github.com/new). Pode usar o nome `nte`. Deixe o repositório vazio, sem criar um README automático.
+2. Crie um [repositório no GitHub](https://github.com/new). Pode usar o nome `exilinho`. Deixe o repositório vazio, sem criar um README automático.
 3. Clique em **uploading an existing file**. Se o repositório já tiver arquivos, use **Add file → Upload files**. Arraste o conteúdo extraído, incluindo as pastas `api` e `tests`. Confira que `api/sugestoes.js` aparece dentro de `api` e que `index.html` está na raiz. Envie os arquivos descompactados e clique em **Commit changes**.
 4. Abra [New Project na Vercel](https://vercel.com/new), conecte sua conta do GitHub e clique em **Import** ao lado do repositório.
 5. Deixe **Root Directory** na raiz (`./`). Se o painel pedir **Framework Preset**, selecione **Other**. Clique em **Deploy** e abra o endereço gerado.
@@ -43,7 +43,7 @@ O endereço `/api/sugestoes` informa a disponibilidade e recebe mensagens. A lei
 
 Abra o endereço principal em uma janela anônima. Escolha **Campanha**, **Atlas** ou **Primeiros passos**. Selecione uma classe e continue. Criar um personagem é opcional. As próximas visitas no mesmo navegador passam direto ao guia.
 
-O progresso é local a cada endereço. Para levar um personagem da prévia para a URL definitiva, use **Meu personagem → Exportar progresso** na origem. Na primeira tela do novo endereço, escolha **Importar progresso** e abra o arquivo JSON. A importação cria uma cópia.
+O progresso é local a cada endereço. Para levar um personagem da prévia para a URL definitiva, use **Meu personagem → Exportar progresso** na origem. Na primeira tela do novo endereço, escolha **Importar progresso** e abra o arquivo JSON. A importação cria uma cópia. Arquivos de progresso das versões anteriores também são aceitos. Para atualizar um projeto já publicado, mantenha o endereço atual e inclua os arquivos de marca `exilinho.svg` e `emblema.svg` na raiz.
 
 ## Testes locais
 
