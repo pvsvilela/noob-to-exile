@@ -1,0 +1,10 @@
+.env*
+.vercel/
+node_modules/
+public/
+tests/
+*.md
+servidor.py
+__pycache__/
+caixa-trilha/
+*.sqlite3*

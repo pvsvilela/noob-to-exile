@@ -14,6 +14,14 @@ O arquivo `vercel.json` já define a instalação, a compilação e a pasta de s
 
 Depois da conexão, cada envio para a branch de produção, normalmente `main`, inicia uma nova publicação. Para atualizar, salve os arquivos alterados nos mesmos caminhos e confirme as mudanças no GitHub.
 
+## Exilinho 1.1 · Modos de jogo
+
+Em **Qual modo jogar?** no início, **Ajuda → Modos de jogo** ou `#modos`, compare as oito combinações de liga temporária ou Standard, Trade ou SSF e Softcore ou Hardcore. A consulta funciona antes de escolher uma classe. **Usar no guia** salva a preferência local do perfil. O site não acessa a conta do jogo.
+
+O modo salvo acompanha a exportação do personagem. Arquivos anteriores continuam funcionando. Em SSF, duas lições de Primeiros passos ensinam obtenção de recursos e farm sem comércio. O guia mantém as marcações das lições de Trade e SSF separadas e recomenda a organização solo do baú. Para trocar de modo no guia, escolha outra combinação e salve de novo.
+
+A versão do guia é 1.1. A referência de jogo é PoE 2 1.0, com Conquerors of Wraeclast como exemplo de liga temporária. Não há detecção automática de temporada. Ao mudar de liga, revise as [notas oficiais](https://pathofexile2.com/community/post/683), a [Wiki de ligas](https://www.poe2wiki.net/wiki/League) e as [regras de morte](https://www.poe2wiki.net/wiki/Character_death).
+
 ## Abas do baú
 
 Abra **Ajuda → Abas do baú** (`#stash`). Em **Organizar grátis**, veja um exemplo com as quatro abas iniciais e como ativar afinidades. Em **Ordem de compra**, escolha campanha, Atlas, vendas ou solo sem trocas. Marque **Já tenho** para adaptar a próxima sugestão. Essas marcações ficam no navegador, são compartilhadas pelos personagens e ficam fora da exportação individual.

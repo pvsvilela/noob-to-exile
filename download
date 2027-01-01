@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+caixa-trilha/
+*.sqlite3*
+node_modules/
+public/
+.vercel/
+.env*
